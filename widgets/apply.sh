@@ -2,6 +2,19 @@
 # Chép widget vào project Android do Capacitor tạo ra, rồi khai báo trong AndroidManifest.
 set -e
 APP=android/app/src/main
+
+# Thêm lại đuôi file nếu bị mất khi tải lên GitHub (vd: widget_2x2 -> widget_2x2.xml)
+fix_ext() {
+  for f in "$1"/*; do
+    [ -f "$f" ] || continue
+    case "$(basename "$f")" in *.*) continue ;; esac
+    if [ -e "$f.$2" ]; then rm "$f"; else mv "$f" "$f.$2"; fi
+    echo "Đã sửa tên: $f -> $f.$2"
+  done
+}
+fix_ext widgets/java java
+for d in layout xml drawable; do fix_ext "widgets/res/$d" xml; done
+
 cp widgets/java/*.java "$APP/java/com/lichamviet/app/"
 cp -r widgets/res/* "$APP/res/"
 python3 - "$APP/AndroidManifest.xml" <<'PY'
