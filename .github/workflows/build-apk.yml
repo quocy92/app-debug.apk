@@ -25,8 +25,12 @@ jobs:
 
       - name: Tạo project Android
         run: |
+          rm -rf android
           npx cap add android
           npx cap sync android
+
+      - name: Thêm widget màn hình chính
+        run: bash widgets/apply.sh
 
       - name: Build APK
         working-directory: android
