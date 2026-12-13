@@ -1,0 +1,7 @@
+This XML file does not appear to have any style information associated with it. The document tree is shown below.
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="12dp" android:background="@drawable/bg_widget_light">
+<TextView android:id="@+id/w_dow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#000000" android:textSize="12sp"/>
+<TextView android:id="@+id/w_day" android:layout_width="wrap_content" android:layout_height="0dp" android:layout_weight="1" android:gravity="center_vertical" android:textColor="#000000" android:textSize="46sp" android:textStyle="bold" android:fontFamily="serif"/>
+<TextView android:id="@+id/w_lunar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#000000" android:textSize="13sp" android:textStyle="bold"/>
+<TextView android:id="@+id/w_cc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#000000" android:textSize="11sp"/>
+</LinearLayout>
