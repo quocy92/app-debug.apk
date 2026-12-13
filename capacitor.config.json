@@ -1,0 +1,6 @@
+{
+  "appId": "com.lichamviet.app",
+  "appName": "Lịch Âm Việt",
+  "webDir": "www",
+  "android": { "backgroundColor": "#121815" }
+}
